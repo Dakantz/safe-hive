@@ -126,6 +126,9 @@ else
     # $HOME is the host's home here; claude is on the image's PATH
     set HIVE_COMMAND claude
 end
+if not test -f "$AGENT_DIR/.claude.json"
+    echo '{}' > "$AGENT_DIR/.claude.json"
+end
 # Common docker args
 set DOCKER_ARGS \
     -d --init \

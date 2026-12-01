@@ -47,3 +47,5 @@ claude doctor
 claude
 pi
 claude
+ls /Users/benedikt/tugraz/cgv/oop2/2025/slides/
+uv sync
